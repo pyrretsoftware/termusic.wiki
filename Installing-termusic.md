@@ -1,11 +1,11 @@
 The easiest and fastest way to install termusic is via npm, this can be done by running:
 
-``npm i -g termusic``
+`npm i -g termusic`
 
 This installs termusic globally and you can then run it by typing `termusic` in a terminal.
 
 You can also install an unstable beta release termusic directly from github by running:
 
-``npm install -g git+https://github.com/pyrretsoftware/termusic.git``
+`npm install -g git+https://github.com/pyrretsoftware/termusic.git`
 
 This is generally slower and will get you an unstable release of termusic that could contain bugs.
