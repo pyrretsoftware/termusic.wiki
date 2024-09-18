@@ -8,4 +8,4 @@ You can also install an unstable beta release of termusic directly from github b
 
 `npm install -g git+https://github.com/pyrretsoftware/termusic.git`
 
-This is generally slower and will get you an unstable release of termusic that could contain bugs. If you do this you will also have to reinstall termusic when you want to update
+This is generally slower and will get you an unstable release of termusic that could contain bugs. If you do this you will also have to reinstall termusic when you want to update, and reinstalling will cause you to lose your configuration.
